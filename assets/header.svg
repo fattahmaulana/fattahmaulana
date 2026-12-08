@@ -13,31 +13,31 @@
       <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="frame"><rect width="1200" height="380" rx="18"/></clipPath>
-    <clipPath id="typeClip"><rect class="type-mask" x="0" y="250" height="50" width="0"/></clipPath>
+    <clipPath id="typeClip"><rect class="type-mask" x="0" y="250" height="50" width="1200"/></clipPath>
   </defs>
 
   <style>
     .grid   { animation: drift 12s linear infinite; }
     .glow   { animation: breathe 6s ease-in-out infinite; transform-origin: 600px 190px; }
     .scan   { animation: scan 5s cubic-bezier(.4,0,.2,1) infinite; }
-    .hello  { opacity: 0; animation: up 1s cubic-bezier(.16,1,.3,1) .2s forwards; }
-    .name   { opacity: 0; animation: up 1.2s cubic-bezier(.16,1,.3,1) .5s forwards; }
-    .line   { stroke-dasharray: 520; stroke-dashoffset: 520; animation: draw 1.4s cubic-bezier(.65,0,.35,1) 1.1s forwards; }
-    .type-mask { animation: type 2.2s steps(34, end) 1.8s forwards; }
-    .cursor { opacity: 0; animation: show 0s 1.8s forwards, blink 1s step-end 1.8s infinite; }
+    .hello  { animation: up 1s cubic-bezier(.16,1,.3,1) .2s both; }
+    .name   { animation: up 1.2s cubic-bezier(.16,1,.3,1) .5s both; }
+    .line   { stroke-dasharray: 520; animation: draw 1.4s cubic-bezier(.65,0,.35,1) 1.1s both; }
+    .type-mask { animation: type 2.2s steps(34, end) 1.8s both; }
+    .cursor { animation: blink 1s step-end 1.8s infinite; }
     .dot    { animation: orbit 8s linear infinite; transform-origin: 600px 190px; }
-    .corner { opacity: 0; animation: fade 1s ease 1.4s forwards; }
+    .corner { animation: fade 1s ease 1.4s both; }
 
     @keyframes drift  { from { transform: translate(0,0); } to { transform: translate(-40px,-40px); } }
     @keyframes breathe{ 0%,100% { transform: scale(1); opacity: .7; } 50% { transform: scale(1.15); opacity: 1; } }
     @keyframes scan   { 0% { transform: translateY(-120px); } 100% { transform: translateY(420px); } }
     @keyframes up     { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
-    @keyframes draw   { to { stroke-dashoffset: 0; } }
-    @keyframes type   { to { width: 1200px; } }
+    @keyframes draw   { from { stroke-dashoffset: 520; } to { stroke-dashoffset: 0; } }
+    @keyframes type   { from { width: 0; } to { width: 1200px; } }
     @keyframes show   { to { opacity: 1; } }
     @keyframes blink  { 50% { opacity: 0; } }
     @keyframes orbit  { to { transform: rotate(360deg); } }
-    @keyframes fade   { to { opacity: 1; } }
+    @keyframes fade   { from { opacity: 0; } to { opacity: 1; } }
 
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; }
