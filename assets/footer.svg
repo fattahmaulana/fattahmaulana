@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160">
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="160" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .wave { animation: slide 10s linear infinite; }
+    .w2   { animation-duration: 16s; animation-direction: reverse; }
+    .txt  { animation: breathe 4s ease-in-out infinite; }
+    @keyframes slide   { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+    @keyframes breathe { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="160" fill="#000000"/>
+    <path class="wave" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"
+      d="M0 110 Q150 80 300 110 T600 110 T900 110 T1200 110 T1500 110 T1800 110"/>
+    <path class="wave w2" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"
+      d="M0 125 Q150 145 300 125 T600 125 T900 125 T1200 125 T1500 125 T1800 125"/>
+    <text class="txt" x="600" y="70" text-anchor="middle"
+      font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="18"
+      letter-spacing="4" fill="#ffffff">THANKS FOR VISITING  /  LET'S BUILD SOMETHING</text>
+  </g>
+</svg>

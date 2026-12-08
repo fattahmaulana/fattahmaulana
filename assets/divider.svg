@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .beam { animation: run 3.5s cubic-bezier(.65,0,.35,1) infinite; }
+    .dot  { animation: pulse 3.5s ease-in-out infinite; transform-origin: 600px 12px; }
+    @keyframes run   { 0% { transform: translateX(-260px); } 100% { transform: translateX(1200px); } }
+    @keyframes pulse { 0%,100% { transform: scale(1); opacity: .5; } 50% { transform: scale(1.6); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="0" y="11.5" width="1200" height="1" fill="url(#fade)"/>
+  <rect class="beam" x="0" y="11" width="220" height="2" rx="1" fill="url(#beam)"/>
+  <circle class="dot" cx="600" cy="12" r="3" fill="#ffffff"/>
+</svg>

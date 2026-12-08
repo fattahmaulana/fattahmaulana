@@ -1,101 +1,88 @@
 <!-- ================= HEADER ================= -->
 <div align="center">
 
-  <h1>
-    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="26" />
-    Hi, I'm Maulana Abdul Fattah
-  </h1>
+<img src="./assets/header.svg" width="100%" alt="Maulana Abdul Fattah" />
 
-  <p><i>Creative Developer • Graphic Designer</i></p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=600&lines=Design+meets+code.;Visual+thinking+%2B+problem+solving.;Minimal.+Clear.+Purposeful.;Building+interfaces+that+feel+right." alt="Typing SVG" />
+</a>
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&color=00FF88&center=true&vCenter=true&width=520&lines=Creative+Development;Visual+Thinking+%26+Problem+Solving;Minimal.+Clear.+Purposeful." />
-  </a>
+<br/><br/>
 
-  <br />
-
-  <p align="center">
-  <a href="https://www.linkedin.com/in/maulanaabdulfattah" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%23000000.svg?style=for-the-badge&logo=linkedin&logoColor=%2339FF14"/>
-  </a>
-  &nbsp;&nbsp;
-
-  <a href="https://www.behance.net/fattahmaulana" target="_blank">
-    <img src="https://img.shields.io/badge/Behance-%23000000.svg?style=for-the-badge&logo=behance&logoColor=%2339FF14"/>
-  </a>
-  &nbsp;&nbsp;
-
-  <a href="https://www.instagram.com/fattahmaulana_" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23000000.svg?style=for-the-badge&logo=instagram&logoColor=%2339FF14"/>
-  </a>
-</p>
-
-  
+<a href="https://www.linkedin.com/in/maulanaabdulfattah" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.behance.net/fattahmaulana" target="_blank"><img src="https://img.shields.io/badge/Behance-000000?style=for-the-badge&logo=behance&logoColor=white" /></a>
+<a href="https://www.instagram.com/fattahmaulana_" target="_blank"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=fattahmaulana&style=for-the-badge&color=000000&label=VISITORS" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
 <!-- ================= ABOUT ================= -->
-## About Me
+## `> about_me`
 
-I am a **Creative Developer** with a background in **Graphic Design**, focused on creating digital experiences that are clear, structured, and visually intentional.  
-My work emphasizes the integration of **design thinking** and **technical execution**, ensuring that every product communicates effectively while maintaining functional reliability.
+```js
+const maulana = {
+  role:      ["Creative Developer", "Graphic Designer"],
+  focus:     "Clear, structured, visually intentional digital products",
+  approach:  "Design thinking + technical execution",
+  values:    ["clarity", "consistency", "purpose", "detail"],
+  currently: "Crafting interfaces where design and code work as one",
+};
+```
 
-I value clarity, consistency, and purpose in both design and development, with strong attention to detail and user experience.
+I build digital experiences that look good and work well.
+My design background shapes how I write code.
+Every layout has a reason. Every pixel has a job.
 
----
+<img src="./assets/divider.svg" width="100%" />
 
 <!-- ================= TOOLBOX ================= -->
-## Toolbox
-
-**Design**
-<br />
-<img src="https://img.shields.io/badge/Figma-%23000000.svg?style=for-the-badge&logo=figma&logoColor=%2339FF14" />
-<img src="https://img.shields.io/badge/Photoshop-%23000000.svg?style=for-the-badge&logo=adobephotoshop&logoColor=%2339FF14" />
-<img src="https://img.shields.io/badge/XD-%23000000.svg?style=for-the-badge&logo=adobexd&logoColor=%2339FF14" />
-
-
-**Development**
-<br />
-<img src="https://img.shields.io/badge/HTML-%23000000.svg?style=for-the-badge&logo=html5&logoColor=%2339FF14" />
-<img src="https://img.shields.io/badge/CSS-%23000000.svg?style=for-the-badge&logo=css3&logoColor=%2339FF14" />
-<img src="https://img.shields.io/badge/JavaScript-%23000000.svg?style=for-the-badge&logo=javascript&logoColor=%2339FF14" />
-<img src="https://img.shields.io/badge/React-%23000000.svg?style=for-the-badge&logo=react&logoColor=%2339FF14" />
-<img src="https://img.shields.io/badge/Tailwind-%23000000.svg?style=for-the-badge&logo=tailwindcss&logoColor=%2339FF14" />
-<img src="https://img.shields.io/badge/Flutter-%23000000.svg?style=for-the-badge&logo=flutter&logoColor=%2339FF14" />
-
-
----
-
-<!-- ================= STATS ================= -->
-## Weekly Stats
-
-<img 
-  src="https://github-readme-streak-stats.herokuapp.com/?user=fattahmaulana&theme=transparent&hide_border=true&ring=39FF14&currStreakLabel=39FF14"
-  width="100%" 
-/>
-
-<br />
-
-<img 
-  src="https://github-readme-stats.vercel.app/api?username=fattahmaulana&theme=transparent&hide_border=true&title_color=39FF14&text_color=9f9f9f"
-  width="100%" 
-/>
-
----
-
-<!-- ================= CONTRIBUTION ================= -->
-## Contribution Graph
-
-<img 
-  src="https://github-readme-activity-graph.vercel.app/graph?username=fattahmaulana&bg_color=00000000&color=39FF14&line=39FF14&point=39FF14&hide_border=true"
-  width="100%" 
-/>
-
-
----
+## `> toolbox`
 
 <div align="center">
-  <small>Thanks for visiting! Let's connect and create something awesome.</small>
+
+**DESIGN**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=figma,ps,xd&theme=dark" /></a>
+
+<br/>
+
+**DEVELOPMENT**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,flutter&theme=dark" /></a>
+
 </div>
+
+<img src="./assets/divider.svg" width="100%" />
+
+<!-- ================= STATS ================= -->
+## `> stats`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=fattahmaulana&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=9A9A9A&icon_color=FFFFFF&ring_color=FFFFFF" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fattahmaulana&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=9A9A9A" height="170" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=fattahmaulana&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=9A9A9A&dates=5C5C5C&stroke=2B2B2B" width="100%" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
+
+<!-- ================= CONTRIBUTION ================= -->
+## `> activity`
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fattahmaulana&bg_color=000000&color=9A9A9A&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true&custom_title=Contribution%20Graph" width="100%" />
+
+<br/>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/fattahmaulana/fattahmaulana/output/snake-mono.svg" width="100%" alt="snake animation" />
+</div>
+
+<!-- ================= FOOTER ================= -->
+<br/>
+<img src="./assets/footer.svg" width="100%" />
