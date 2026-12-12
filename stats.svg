@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<style>
+.up{animation:up .9s cubic-bezier(.16,1,.3,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.orbit{animation:orbit 5s linear infinite}@keyframes orbit{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.65,0,.35,1) both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>
+
+<rect x=".5" y=".5" width="1199" height="299" rx="18" fill="#000" stroke="#222"/>
+<rect class="orbit" x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.2" pathLength="100" stroke-dasharray="10 90" stroke-linecap="round"/>
+<text class="up" x="48" y="60" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#6b6b6b">// GITHUB STATS</text>
+<text class="up" x="736" y="60" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#6b6b6b">// TOP LANGUAGES</text>
+<line x1="690" y1="48" x2="690" y2="252" stroke="#1f1f1f"/>
+<g class="up" style="animation-delay:0.20s">
+<text x="48" y="128" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#fff">197</text>
+<text x="48" y="154" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" letter-spacing="1" fill="#6b6b6b">CONTRIBUTIONS (1Y)</text></g>
+<g class="up" style="animation-delay:0.30s">
+<text x="258" y="128" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#fff">155</text>
+<text x="258" y="154" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" letter-spacing="1" fill="#6b6b6b">COMMITS (1Y)</text></g>
+<g class="up" style="animation-delay:0.40s">
+<text x="468" y="128" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#fff">10</text>
+<text x="468" y="154" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" letter-spacing="1" fill="#6b6b6b">PULL REQUESTS</text></g>
+<g class="up" style="animation-delay:0.50s">
+<text x="48" y="232" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#fff">43</text>
+<text x="48" y="258" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" letter-spacing="1" fill="#6b6b6b">REPOSITORIES</text></g>
+<g class="up" style="animation-delay:0.60s">
+<text x="258" y="232" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#fff">103</text>
+<text x="258" y="258" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" letter-spacing="1" fill="#6b6b6b">STARS EARNED</text></g>
+<g class="up" style="animation-delay:0.70s">
+<text x="468" y="232" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#fff">22</text>
+<text x="468" y="258" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" letter-spacing="1" fill="#6b6b6b">FOLLOWERS</text></g>
+<g class="up" style="animation-delay:0.40s">
+<text x="736" y="104" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#fff">Jupyter Notebook</text>
+<text x="1156" y="104" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#8a8a8a">25.7%</text>
+<rect x="736" y="114" width="420" height="6" rx="3" fill="#161616"/>
+<rect class="bar" style="animation-delay:0.70s" x="736" y="114" width="420.0" height="6" rx="3" fill="#ffffff"/></g>
+<g class="up" style="animation-delay:0.52s">
+<text x="736" y="142" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#fff">PHP</text>
+<text x="1156" y="142" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#8a8a8a">24.1%</text>
+<rect x="736" y="152" width="420" height="6" rx="3" fill="#161616"/>
+<rect class="bar" style="animation-delay:0.82s" x="736" y="152" width="394.1" height="6" rx="3" fill="#d6d6d6"/></g>
+<g class="up" style="animation-delay:0.64s">
+<text x="736" y="180" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#fff">HTML</text>
+<text x="1156" y="180" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#8a8a8a">21.8%</text>
+<rect x="736" y="190" width="420" height="6" rx="3" fill="#161616"/>
+<rect class="bar" style="animation-delay:0.94s" x="736" y="190" width="355.9" height="6" rx="3" fill="#a8a8a8"/></g>
+<g class="up" style="animation-delay:0.76s">
+<text x="736" y="218" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#fff">TypeScript</text>
+<text x="1156" y="218" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#8a8a8a">19.7%</text>
+<rect x="736" y="228" width="420" height="6" rx="3" fill="#161616"/>
+<rect class="bar" style="animation-delay:1.06s" x="736" y="228" width="322.0" height="6" rx="3" fill="#7a7a7a"/></g>
+<g class="up" style="animation-delay:0.88s">
+<text x="736" y="256" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#fff">CSS</text>
+<text x="1156" y="256" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#8a8a8a">3.3%</text>
+<rect x="736" y="266" width="420" height="6" rx="3" fill="#161616"/>
+<rect class="bar" style="animation-delay:1.18s" x="736" y="266" width="53.6" height="6" rx="3" fill="#555555"/></g>
+</svg>
