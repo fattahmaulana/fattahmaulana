@@ -70,7 +70,7 @@
 
     <text class="name" x="600" y="190" text-anchor="middle"
           font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="64"
-          font-weight="800" letter-spacing="-1" fill="#ffffff">Maulana Abdul Fattah</text>
+          font-weight="800" letter-spacing="-1" fill="#ffffff">fattahmaulana</text>
 
     <line class="line" x1="340" y1="222" x2="860" y2="222" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
 
