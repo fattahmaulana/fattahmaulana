@@ -27,13 +27,6 @@ jobs:
           GH_USER: ${{ github.repository_owner }}
           OUT_DIR: dist
 
-      - name: Generate snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=#ffffff&color_dots=#111111,#2e2e2e,#5c5c5c,#9a9a9a,#e6e6e6
-
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:

@@ -2,15 +2,14 @@
 <style>
 .up{animation:up .9s cubic-bezier(.16,1,.3,1) both}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-.orbit{animation:orbit 5s linear infinite}
-@keyframes orbit{to{stroke-dashoffset:-100}}
+
 @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
 .arrow{animation:nudge 2.4s ease-in-out infinite}
 @keyframes nudge{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}</style>
 <rect x=".5" y=".5" width="219" height="55" rx="12" fill="#000"/>
 
   <rect x=".5" y=".5" width="219" height="55" rx="12" fill="none" stroke="#222"/>
-  <rect class="orbit" style="animation-delay:-3.75s" x=".5" y=".5" width="219" height="55" rx="12" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.2" pathLength="100" stroke-dasharray="10 90" stroke-linecap="round"/>
+  <defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="0.2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="sc"><rect width="220" height="56" rx="12"/></clipPath></defs><style>.ss{animation:sk 6s cubic-bezier(.65,0,.35,1) 2.7s infinite;transform:translateX(-60px)}@keyframes sk{0%{transform:translateX(-60px)}60%,100%{transform:translateX(220px)}}</style><g clip-path="url(#sc)"><rect class="ss" x="0" y="0" width="60" height="56" fill="url(#sg)"/></g>
 <g class="up" style="animation-delay:0.4s">
 <g transform="translate(22 18) scale(0.8333333333333334)" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.2" ry="10"/><path d="M2 12h20M4 6.5h16M4 17.5h16"/></g>
 <text x="56" y="33" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="14" letter-spacing="1" fill="#fff">Portfolio</text>

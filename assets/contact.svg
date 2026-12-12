@@ -4,8 +4,7 @@
 <style>
 .up{animation:up .9s cubic-bezier(.16,1,.3,1) both}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
-.orbit{animation:orbit 5s linear infinite}
-@keyframes orbit{to{stroke-dashoffset:-100}}
+
 @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
 .wave{animation:slide 12s linear infinite}.w2{animation-duration:18s;animation-direction:reverse}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-600px)}}</style>
@@ -16,7 +15,7 @@
 </g>
 
   <rect x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#222"/>
-  <rect class="orbit" style="animation-delay:-2s" x=".5" y=".5" width="1199" height="299" rx="18" fill="none" stroke="#fff" stroke-opacity=".9" stroke-width="1.2" pathLength="100" stroke-dasharray="10 90" stroke-linecap="round"/>
+  <defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="0.1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="sc"><rect width="1200" height="300" rx="18"/></clipPath></defs><style>.ss{animation:sk 6s cubic-bezier(.65,0,.35,1) 2s infinite;transform:translateX(-192px)}@keyframes sk{0%{transform:translateX(-192px)}60%,100%{transform:translateX(1200px)}}</style><g clip-path="url(#sc)"><rect class="ss" x="0" y="0" width="192" height="300" fill="url(#sg)"/></g>
 <text class="up" style="animation-delay:.1s" x="600" y="64" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#6b6b6b">// CONTACT</text>
 <text class="up" style="animation-delay:.25s" x="600" y="118" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#fff">Ready to take the next step</text>
 <text class="up" style="animation-delay:.4s" x="600" y="164" text-anchor="middle" font-family="'Inter','Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="800" letter-spacing="-1.2" fill="#6b6b6b">for your business?</text>
